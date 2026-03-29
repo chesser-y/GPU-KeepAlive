@@ -111,3 +111,7 @@ cp gpu_burn compare.ptx ../
 pkill -9 gpu_burn
 rm -f ./gpu_stress_logs/burn_pids.txt ./gpu_stress_logs/controller.pid
 ```
+
+## 参考
+https://github.com/wilicc/gpu-burn
+
